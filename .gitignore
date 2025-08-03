@@ -1,0 +1,5 @@
+#index 200
+# Local Netlify folder
+.netlify
+node_modules
+package-lock.json
